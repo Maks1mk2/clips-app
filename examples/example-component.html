@@ -1,0 +1,28 @@
+<!-- 1 -->
+<img [src]="image" alt="Example image">
+
+<!-- 2 -->
+<button (click)="clickMe()">Click</button>
+
+<!-- 3 -->
+<input id="name" [value]="name">
+
+<!-- 4 -->
+<p>{{ userName }}</p>
+
+<!-- 5 -->
+<p>{{ inputName }}</p>
+
+<!-- 7 -->
+<div class="box">
+  <ng-content></ng-content>
+</div>
+
+<!-- 9 -->
+<p>{{ userName | uppercase }}</p>
+
+<!-- 10 -->
+<p>{{ today | date:'short' }}</p>
+
+<!-- 11 -->
+<p>{{ percentValue | percent }}</p>
