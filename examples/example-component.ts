@@ -33,4 +33,17 @@ export class ExampleComponent implements OnInit {
 
   // 11
   percentValue = 0.5;
+
+  // 12
+  uppercaseName = 'alex';
+
+  // 15
+  isLoggedIn = true;
+
+  // 16
+  users = ['Alex', 'John', 'Kate'];
+
+  trackByUser(index: number, user: string) {
+    return user;
+  }
 }

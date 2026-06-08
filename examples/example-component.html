@@ -26,3 +26,24 @@
 
 <!-- 11 -->
 <p>{{ percentValue | percent }}</p>
+
+<!-- 12 -->
+<p>{{ uppercaseName | uppercase }}</p>
+
+<!-- 13 -->
+<p [style.color]="'red'">Привет</p>
+
+<!-- 14 -->
+<div [ngStyle]="{ color: 'green' }">
+  Текст
+</div>
+
+<!-- 15 -->
+<div *ngIf="isLoggedIn">
+  Добро пожаловать!
+</div>
+
+<!-- 16 -->
+<div *ngFor="let user of users; trackBy: trackByUser">
+  {{ user }}
+</div>
