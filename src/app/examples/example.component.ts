@@ -1,8 +1,11 @@
+import { DatePipe, NgStyle, UpperCasePipe, PercentPipe, NgFor, NgIf } from '@angular/common';
 import { Component, Input, OnInit } from '@angular/core';
+
 
 @Component({
   selector: 'app-example',
-  templateUrl: './example-component.html',
+  imports: [NgStyle, UpperCasePipe, DatePipe, PercentPipe, NgFor, NgIf],
+  templateUrl: './example.component.html',
   styleUrls: []
 })
 export class ExampleComponent implements OnInit {
